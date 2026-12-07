@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "previousDate": "2026-11-30",
+  "diffs": [
+    {
+      "competitorId": "innovafence-com",
+      "newUrls": [],
+      "removedUrls": [
+        {
+          "url": "https://innovafence.com/illinois-fence-company/converse-illinois-fence-company/"
+        },
+        {
+          "url": "https://innovafence.com/illinois-fence-company/rossville-illinois-fence-company/"
+        }
+      ],
+      "updatedUrls": []
+    },
+    {
+      "competitorId": "paintersinc-net",
+      "newUrls": [],
+      "removedUrls": [],
+      "updatedUrls": []
+    },
+    {
+      "competitorId": "www-floresfencecompany-com",
+      "newUrls": [],
+      "removedUrls": [],
+      "updatedUrls": []
+    }
+  ]
+}
